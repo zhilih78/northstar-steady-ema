@@ -1,0 +1,1 @@
+{"description":"Low-volatility EMA trend spot bot for predicted-crypto-week-02","engines":{"node":">=22"},"name":"northstar-steady-ema","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","once":"ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
